@@ -1,0 +1,16 @@
+{% extends 'reviews/base.html' %}
+{% block title %}
+    index    
+{% endblock  %}
+
+{% block css %}
+    <link rel="stylesheet" href=""/>    
+{% endblock  %}
+
+{% block content %}
+    <form method="POST" action="/">
+        {% csrf_token %}        
+        {{ form }}                
+        <button type="submit">send</button>        
+    </form>    
+{% endblock  %}
