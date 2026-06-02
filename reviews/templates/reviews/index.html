@@ -1,12 +1,7 @@
 {% extends 'reviews/base.html' %}
 {% load static %}
-{% block title %}
-    index    
-{% endblock  %}
+{% block title %} Your Review {% endblock  %}
 
-{% block css %}
-    <link rel="stylesheet" href="{% static "reviews/styles.css" %}"/>    
-{% endblock  %}
 
 {% block content %}
     <form method="POST" action="/">
